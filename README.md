@@ -33,3 +33,10 @@ RepMe checks for new versions on its own and lets you know when there is one. Be
 Music and lyrics belong to their authors. Respect their rights and YouTube's terms, especially when downloading.
 
 The source code of RepMe Música for PC is not in this repository.
+
+## Support the project
+
+RepMe is free. If you find it useful and want to help it keep growing, you can support its development with a donation:
+
+- [Ko-fi](https://ko-fi.com/prototipoimperfecto)
+- [Cafecito](https://cafecito.app/clauxito)

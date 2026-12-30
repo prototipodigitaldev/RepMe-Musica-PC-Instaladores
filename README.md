@@ -26,7 +26,7 @@ Windows may warn you that it doesn't recognize the author, because the installer
 
 ## How it updates
 
-RepMe checks for new versions on its own and lets you know when there is one. Before deciding, you can see what's new and the VirusTotal result. It only downloads the update if you click "Actualizar" (Update), and before installing it checks that it is the file published here. Then it closes, updates and reopens on its own.
+RepMe checks for new versions on its own and lets you know when there is one. Before deciding, you can see what's new and the VirusTotal result. It only downloads the update if you click "Update", and before installing it checks that it is the file published here. Then it closes, updates and reopens on its own.
 
 ## Responsible use
 

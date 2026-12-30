@@ -28,11 +28,37 @@ Windows may warn you that it doesn't recognize the author, because the installer
 
 RepMe checks for new versions on its own and lets you know when there is one. Before deciding, you can see what's new and the VirusTotal result. It only downloads the update if you click "Update", and before installing it checks that it is the file published here. Then it closes, updates and reopens on its own.
 
+## VirusTotal
+
+Every installer is uploaded to [VirusTotal](https://www.virustotal.com) before publishing. If any engine flags it as malicious or suspicious, the version is not published. When it comes back clean, the release notes include the result and a link to the report.
+
+To check it yourself:
+
+- Compute the sha256 of the downloaded installer (in PowerShell: `Get-FileHash file.exe -Algorithm SHA256`).
+- Paste it into the search box on virustotal.com, or open `https://www.virustotal.com/gui/file/<sha256>`. You can also upload the installer from the "File" tab.
+- The sha256 must match the one in `update.json`, which is attached to the release.
+
+## Privacy
+
+RepMe has no servers of its own and the developer receives no data from you. What is stored on your PC and which services the app connects to are explained in the [privacy policy](PRIVACY.md).
+
 ## Responsible use
 
 Music and lyrics belong to their authors. Respect their rights and YouTube's terms, especially when downloading.
 
 The source code of RepMe Música for PC is not in this repository.
+
+## License
+
+RepMe Música for PC is free to use. Its source code is not public. The third-party software it includes keeps its own licenses, listed in `LICENCIAS.txt` inside the installation folder.
+
+## Credits
+
+- [YouTube.js](https://github.com/LuanRT/YouTube.js), to connect to YouTube Music.
+- [LRCLIB](https://lrclib.net), for the lyrics.
+- [Electron](https://www.electronjs.org), the base of the app.
+- [Mediabunny](https://mediabunny.dev), [LAME](https://lame.sourceforge.io) and [opus-decoder](https://github.com/eshaz/wasm-audio-decoders), to convert downloads.
+- [Figtree](https://github.com/erikdkennedy/figtree), the typeface.
 
 ## Support the project
 

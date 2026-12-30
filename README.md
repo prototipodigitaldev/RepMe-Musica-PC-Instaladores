@@ -1,3 +1,5 @@
+<img src="docs/logo.png" width="96" alt="RepMe logo">
+
 # RepMe Música for PC
 
 RepMe's music, now on your PC. Listen to YouTube Music on Windows, with your playlists and downloads all in one place.

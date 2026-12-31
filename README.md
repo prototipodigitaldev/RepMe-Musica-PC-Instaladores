@@ -28,7 +28,7 @@ RepMe's music, now on your PC. Listen to YouTube Music on Windows, with your pla
 - **Search** for songs, artists, albums and playlists, with suggestions as you type. The search bar is always at the top; click it without typing to see your recent searches and categories.
 - **Browse by genre or mood:** pick a card in Search, like Rock, Salsa or Anime, and discover music.
 - **Discover music** from a home screen built around what you listen to: your artists, mixes made for you and songs similar to the ones you like.
-- **Sign in, if you want,** to see your liked songs and your YouTube Music playlists. RepMe gives you a code to enter on Google's page and never sees your password.
+- **Sign in, if you want,** to see your liked songs and your YouTube Music playlists. RepMe gives you a code to enter on Google's page and never sees your password. Liking a song no longer reloads your whole library.
 - **Create and organize playlists.** They are always on the left, with their covers, and the "+" button creates a new one. With your account, changes also show up in YouTube Music.
 - **See the lyrics** while a song plays, when available. If they are synced, they scroll on their own and highlight the current line.
 - **Crossfade between songs:** as one ends, it fades out while the next one fades in. Turn it on in the player bar and choose the seconds in Settings.

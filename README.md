@@ -6,15 +6,33 @@ RepMe's music, now on your PC. Listen to YouTube Music on Windows, with your pla
 
 > RepMe is an independent project. **It is not affiliated with Google or YouTube.**
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/capturas/01-home.png" width="100%" alt="Home screen with quick picks and recently played songs">
+</p>
+<p align="center">
+  <img src="docs/capturas/02-search.png" width="49%" alt="Song search results">
+  <img src="docs/capturas/03-playlist.png" width="49%" alt="An open playlist with its songs">
+</p>
+<p align="center">
+  <img src="docs/capturas/04-lyrics.png" width="49%" alt="Full-size player with synced lyrics and the queue">
+  <img src="docs/capturas/05-right-click-download.png" width="49%" alt="Downloading an album with a right-click">
+</p>
+<p align="center">
+  <img src="docs/capturas/06-downloads.png" width="100%" alt="Downloads screen with songs grouped by artist">
+</p>
+
 ## What you can do
 
-- **Search** for songs, artists, albums and playlists, with suggestions as you type.
+- **Search** for songs, artists, albums and playlists, with suggestions as you type. The search bar is always at the top; click it without typing to see your recent searches and categories.
 - **Discover music** from a home screen built around what you listen to: your artists, mixes made for you and songs similar to the ones you like.
 - **Sign in, if you want,** to see your liked songs and your YouTube Music playlists. RepMe gives you a code to enter on Google's page and never sees your password.
-- **Create and organize playlists.** With your account, changes also show up in YouTube Music.
+- **Create and organize playlists.** They are always on the left, with their covers, and the "+" button creates a new one. With your account, changes also show up in YouTube Music.
 - **See the lyrics** while a song plays, when available. If they are synced, they scroll on their own and highlight the current line.
-- **Download** songs, albums and playlists to listen offline. You choose the format (Opus, M4A or MP3), the quality and the folder.
+- **Download** songs, albums and playlists to listen offline. For a whole album or playlist, right-click it. You choose the format (Opus, M4A or MP3), the quality and the folder.
 - **Pick up where you left off:** when you reopen RepMe, you'll find the same queue and the same song.
+- **Use it in English or Spanish.** Switch languages with the button at the top.
 
 ## How to install
 
